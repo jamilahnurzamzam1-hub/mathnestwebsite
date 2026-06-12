@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aljabar Boolean - MathNest</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-[#FAFAFC]">
+
+    <!-- NAVBAR -->
+
+    <nav class="bg-white border-b sticky top-0 z-50">
+
+        <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
+
+            <a href="index.html"
+               class="flex items-center gap-2">
+
+                <span class="text-2xl">🌸</span>
+
+                <h1 class="text-2xl font-bold text-[#8B9DFF]">
+                    MathNest
+                </h1>
+
+            </a>
+
+        </div>
+
+    </nav>
+
+    <!-- HEADER -->
+
+    <section class="max-w-5xl mx-auto px-6 py-12">
+
+        <span class="bg-purple-100 text-purple-600 px-4 py-2 rounded-full">
+            📖 Materi 1
+        </span>
+
+        <h1 class="text-5xl font-bold mt-6 text-gray-800">
+            Aljabar Boolean
+        </h1>
+
+        <p class="text-gray-500 mt-4 text-lg">
+            Aljabar Boolean adalah sistem matematika yang digunakan
+            untuk memodelkan logika dan rangkaian digital.
+        </p>
+
+    </section>
+
+    <!-- TUJUAN -->
+
+    <section class="max-w-5xl mx-auto px-6">
+
+        <div class="bg-white rounded-3xl border p-8">
+
+            <h2 class="text-2xl font-bold mb-4">
+                🎯 Tujuan Pembelajaran
+            </h2>
+
+            <ul class="space-y-3 text-gray-600">
+
+                <li>✅ Memahami konsep Boolean</li>
+                <li>✅ Mengenal operator logika</li>
+                <li>✅ Memahami hukum Boolean</li>
+                <li>✅ Mengenal SOP dan POS</li>
+                <li>✅ Mengenal Karnaugh Map</li>
+
+            </ul>
+
+        </div>
+
+    </section>
+
+    <!-- MATERI -->
+
+    <section class="max-w-5xl mx-auto px-6 py-10">
+
+        <div class="bg-white rounded-3xl border p-8">
+
+            <h2 class="text-3xl font-bold">
+                1. Definisi Aljabar Boolean
+            </h2>
+
+            <p class="text-gray-600 mt-4 leading-relaxed">
+                Aljabar Boolean merupakan cabang matematika yang
+                menggunakan dua nilai yaitu:
+            </p>
+
+            <div class="grid md:grid-cols-2 gap-6 mt-6">
+
+                <div class="bg-green-50 p-6 rounded-2xl">
+
+                    <h3 class="font-bold text-xl">
+                        1 = TRUE
+                    </h3>
+
+                    <p class="text-gray-600 mt-2">
+                        Menyatakan kondisi benar.
+                    </p>
+
+                </div>
+
+                <div class="bg-red-50 p-6 rounded-2xl">
+
+                    <h3 class="font-bold text-xl">
+                        0 = FALSE
+                    </h3>
+
+                    <p class="text-gray-600 mt-2">
+                        Menyatakan kondisi salah.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- OPERATOR -->
+
+    <section class="max-w-5xl mx-auto px-6 pb-10">
+
+        <div class="bg-white rounded-3xl border p-8">
+
+            <h2 class="text-3xl font-bold">
+                2. Operator Boolean
+            </h2>
+
+            <div class="overflow-x-auto mt-6">
+
+                <table class="w-full border">
+
+                    <tr class="bg-gray-100">
+                        <th class="border p-3">Operator</th>
+                        <th class="border p-3">Simbol</th>
+                        <th class="border p-3">Arti</th>
+                    </tr>
+
+                    <tr>
+                        <td class="border p-3">AND</td>
+                        <td class="border p-3">.</td>
+                        <td class="border p-3">Dan</td>
+                    </tr>
+
+                    <tr>
+                        <td class="border p-3">OR</td>
+                        <td class="border p-3">+</td>
+                        <td class="border p-3">Atau</td>
+                    </tr>
+
+                    <tr>
+                        <td class="border p-3">NOT</td>
+                        <td class="border p-3">'</td>
+                        <td class="border p-3">Negasi</td>
+                    </tr>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- DE MORGAN -->
+
+    <section class="max-w-5xl mx-auto px-6 pb-10">
+
+        <div class="bg-blue-50 border border-blue-200 rounded-3xl p-8">
+
+            <h2 class="text-2xl font-bold">
+                📌 Hukum De Morgan
+            </h2>
+
+            <div class="mt-6 space-y-3 text-xl">
+
+                <p>(A + B)' = A'B'</p>
+
+                <p>(AB)' = A' + B'</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <div class="bg-white rounded-3xl border p-8 mb-8">
+
+    <div class="flex justify-between mb-3">
+
+        <span class="font-semibold">
+            Progress Materi
+        </span>
+
+        <span>
+            25%
+        </span>
+
+    </div>
+
+    <div class="h-4 bg-gray-100 rounded-full">
+
+        <div class="h-full w-1/4 bg-[#8B9DFF] rounded-full">
+        </div>
+
+    </div>
+
+</div>
+
+    <!-- QUIZ -->
+
+    <section class="max-w-5xl mx-auto px-6 pb-20">
+
+        <div class="bg-white rounded-3xl border p-8">
+
+            <h2 class="text-2xl font-bold">
+                📝 Quiz Singkat
+            </h2>
+
+            <p class="mt-6">
+                Hukum De Morgan untuk (A + B)' adalah?
+            </p>
+
+            <button
+                onclick="cekJawaban('A')"
+                class="block w-full mt-4 border rounded-xl p-3 text-left">
+                A. A' + B'
+            </button>
+
+            <button
+                onclick="cekJawaban('B')"
+                class="block w-full mt-3 border rounded-xl p-3 text-left">
+                B. A'B'
+            </button>
+
+            <button
+                onclick="cekJawaban('C')"
+                class="block w-full mt-3 border rounded-xl p-3 text-left">
+                C. AB
+            </button>
+
+            <div id="hasil"
+                 class="mt-6 font-bold text-lg"></div>
+
+        </div>
+
+    </section>
+
+    <button
+    onclick="selesaiMateri()"
+    class="mt-8 bg-green-500 hover:bg-green-600 text-white px-6 py-3 rounded-xl">
+
+    ✓ Tandai Selesai
+
+</button>
+
+<script>
+
+function selesaiMateri(){
+
+    alert("🎉 Selamat! Materi Aljabar Boolean berhasil diselesaikan.");
+
+}
+
+</script>
+
+    <script>
+
+        function cekJawaban(jawaban){
+
+            let hasil = document.getElementById("hasil");
+
+            if(jawaban === "B"){
+
+                hasil.innerHTML =
+                "✅ Benar! (A+B)' = A'B'";
+
+                hasil.className =
+                "mt-6 font-bold text-green-600";
+
+            }
+
+            else{
+
+                hasil.innerHTML =
+                "❌ Salah, coba lagi.";
+
+                hasil.className =
+                "mt-6 font-bold text-red-500";
+
+            }
+
+        }
+
+    </script>
+
+    <div class="mt-8">
+
+    <h3 class="text-xl font-bold mb-4">
+        Truth Table AND
+    </h3>
+
+    <table class="w-full border">
+
+        <tr class="bg-gray-100">
+
+            <th class="border p-3">A</th>
+            <th class="border p-3">B</th>
+            <th class="border p-3">A.B</th>
+
+        </tr>
+
+        <tr>
+            <td class="border p-3">0</td>
+            <td class="border p-3">0</td>
+            <td class="border p-3">0</td>
+        </tr>
+
+        <tr>
+            <td class="border p-3">0</td>
+            <td class="border p-3">1</td>
+            <td class="border p-3">0</td>
+        </tr>
+
+        <tr>
+            <td class="border p-3">1</td>
+            <td class="border p-3">0</td>
+            <td class="border p-3">0</td>
+        </tr>
+
+        <tr>
+            <td class="border p-3">1</td>
+            <td class="border p-3">1</td>
+            <td class="border p-3">1</td>
+        </tr>
+
+    </table>
+
+</div>
+
+<div class="text-center mt-10">
+
+    <a href="materi.html"
+       class="inline-block border border-[#8B9DFF] text-[#8B9DFF] px-6 py-3 rounded-xl">
+
+        ← Kembali ke Materi
+
+    </a>
+
+</div>
+
+</body>
+</html>
